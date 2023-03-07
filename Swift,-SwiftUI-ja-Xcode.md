@@ -15,7 +15,7 @@ Kasutatakse rakenduste loomiseks Apple’i platvormidele | Võimaldab luua koodi
 
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*UmVXNKkQIyR_ZzOntzPzgg.png)
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-a485b038-7fff-202f-baa6-eec512c9a6c3"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:14pt;margin-bottom:0pt;padding:0pt 0pt 14pt 0pt;"><span style="font-size:12pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">**Swift võrdluses Javaga**************</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-a485b038-7fff-202f-baa6-eec512c9a6c3"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:14pt;margin-bottom:0pt;padding:0pt 0pt 14pt 0pt;"><span style="font-size:12pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">**Swift võrdluses Javaga**</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Java | Swift
 -- | --
